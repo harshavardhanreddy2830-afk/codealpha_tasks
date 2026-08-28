@@ -1,0 +1,12 @@
+STOCKPULSE PORTFOLIO REPORT
+======================================================================
+
+AAPL | Quantity: 10 | Buy Price: $160.00 | Current Price: $180.00 | Value: $1800.00 | P/L: $200.00
+TSLA | Quantity: 5 | Buy Price: $220.00 | Current Price: $250.00 | Value: $1250.00 | P/L: $150.00
+MSFT | Quantity: 3 | Buy Price: $380.00 | Current Price: $420.00 | Value: $1260.00 | P/L: $120.00
+NVDA | Quantity: 10 | Buy Price: $100.00 | Current Price: $120.00 | Value: $1200.00 | P/L: $200.00
+
+======================================================================
+Total Invested: $4840.00
+Current Value: $5510.00
+Total P/L: $670.00
